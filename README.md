@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-dhineshbabu9214%40gmail.com-00BFFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhineshbabu9214@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhinesh-babu-3b782628a/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhinesh-Manikandan/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View-FF6A00?style=for-the-badge&logo=todoist&logoColor=white)](https://in.bold.pro/my/dhinesh-babu-profile-250912190018)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View-FF6A00?style=for-the-badge&logo=todoist&logoColor=white)](https://dhinesh-portfolio-omega.vercel.app)
 
 
 
