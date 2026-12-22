@@ -163,6 +163,6 @@ Built **Change Studio**, an internal change-readiness platform for ITSM reportin
 ### 🗒️ Open to collaboration in Full Stack Development, Data Science & ML!
 **Let's connect and build something great together 🙌**
 
-[![Portfolio](https://img.shields.io/badge/View%20Full%20Profile-FF6A00?style=for-the-badge)](https://in.bold.pro/my/dhinesh-babu-profile-250912190018)
+[![Portfolio](https://img.shields.io/badge/View%20Full%20Profile-FF6A00?style=for-the-badge)](https://dhinesh-portfolio-omega.vercel.app)
 
 </div>
